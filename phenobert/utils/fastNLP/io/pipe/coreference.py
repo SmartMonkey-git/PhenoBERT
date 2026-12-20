@@ -6,7 +6,6 @@ import collections
 
 import numpy as np
 
-from fastNLP.core.vocabulary import Vocabulary
 from .pipe import Pipe
 from ..data_bundle import DataBundle
 from ..loader.coreference import CoReferenceLoader

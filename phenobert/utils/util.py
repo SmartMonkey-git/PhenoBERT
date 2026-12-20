@@ -736,7 +736,6 @@ class EarlyStopping:
         self.flag = False
 
     def __call__(self, score, model):
-
         if self.best_score is None:
             self.best_score = score
             self.save_checkpoint(score, model)

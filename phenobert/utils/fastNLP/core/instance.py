@@ -23,7 +23,6 @@ class Instance(object):
     """
 
     def __init__(self, **fields):
-
         self.fields = fields
 
     def add_field(self, field_name, field):

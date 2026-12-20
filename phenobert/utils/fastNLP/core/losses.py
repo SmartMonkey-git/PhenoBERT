@@ -206,7 +206,6 @@ class LossFunc(LossBase):
     """
 
     def __init__(self, func, key_map=None, **kwargs):
-
         super(LossFunc, self).__init__()
         _check_function_or_method(func)
         self.get_loss = func
@@ -380,7 +379,6 @@ class LossInForward(LossBase):
         return kwargs[self.loss_key]
 
     def __call__(self, pred_dict, target_dict, check=False):
-
         loss = self.get_loss(**pred_dict)
 
         if not (isinstance(loss, torch.Tensor) and len(loss.size()) == 0):

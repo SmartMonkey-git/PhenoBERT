@@ -8,8 +8,6 @@ import torch
 import torch.nn.functional as F
 from torch import nn
 
-from fastNLP.modules.utils import initial_parameter
-
 
 class DotAttention(nn.Module):
     """

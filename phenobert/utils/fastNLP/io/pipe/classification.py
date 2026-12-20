@@ -53,7 +53,6 @@ class _CLSPipe(Pipe):
     """
 
     def __init__(self, tokenizer: str = "spacy", lang="en"):
-
         self.tokenizer = get_tokenizer(tokenizer, lang=lang)
 
     def _tokenize(self, data_bundle, field_name=Const.INPUT, new_field_name=None):
